@@ -1,0 +1,21 @@
+name: WorldCore
+version: 1.0.0
+main: com.worldcore.WorldCore
+api-version: 1.21
+author: You
+description: Custom structures, dungeons, lore & world management
+depend: [WorldEdit]
+
+commands:
+  wc:
+    description: WorldCore main command
+    usage: /wc <struct|dungeon|protect|spawn|lore|reload>
+    permission: worldcore.use
+
+permissions:
+  worldcore.use:
+    description: Basic access
+    default: true
+  worldcore.admin:
+    description: Admin commands
+    default: op

@@ -1,0 +1,103 @@
+# ══════════════════════════════════════
+#        WorldCore - config.yml
+# ══════════════════════════════════════
+
+# ─── الستراكشرات ─────────────────────────
+# ضع ملفات .schem في plugins/WorldCore/structures/
+structures:
+
+  viking-village:
+    schematic: "viking_village.schem"
+    biome: SNOW           # ANY | SNOW | FOREST | DESERT | OCEAN | JUNGLE | MOUNTAIN
+    chance: 0.03          # احتمال الظهور في كل chunk جديد (0.0 - 1.0)
+    min-distance: 800     # أقل مسافة بين نسختين بالمتر
+    lore: "قرية الفايكنج القديمة..."
+    dungeon: false
+
+  desert-ruins:
+    schematic: "desert_ruins.schem"
+    biome: DESERT
+    chance: 0.04
+    min-distance: 600
+    lore: "أنقاض حضارة منسية..."
+    dungeon: false
+
+  dragon-shrine:
+    schematic: "dragon_shrine.schem"
+    biome: ANY
+    chance: 0.01          # نادر جداً
+    min-distance: 2000
+    lore: "ضريح التنين الأبيض..."
+    dungeon: true          # هذا الستراكشر = دنجن
+
+  jungle-temple:
+    schematic: "jungle_temple.schem"
+    biome: JUNGLE
+    chance: 0.05
+    min-distance: 700
+    lore: "معبد مفقود في قلب الغابة..."
+    dungeon: true
+
+  nether-portal-shrine:
+    schematic: "nether_portal_shrine.schem"
+    biome: FOREST
+    chance: 0.02
+    min-distance: 1500
+    lore: "بوابة قديمة إلى عالم مجهول..."
+    dungeon: false
+
+# ─── إعدادات الدنجنز ─────────────────────
+dungeons:
+
+  dragon-shrine:
+    mob-count: 8
+    mob-type: SKELETON     # ZOMBIE | SKELETON | SPIDER | ZOMBIE_VILLAGER | PILLAGER
+    mob-level: 3
+    radius: 40             # نصف قطر منطقة الدنجن بالمتر
+    rewards:
+      - "DIAMOND:2:&b💎 كنز التنين"
+      - "GOLDEN_SWORD:1:&6⚔ سيف الضريح"
+      - "EXPERIENCE_BOTTLE:5"
+
+  jungle-temple:
+    mob-count: 6
+    mob-type: ZOMBIE_VILLAGER
+    mob-level: 2
+    radius: 35
+    rewards:
+      - "EMERALD:3"
+      - "BOW:1:&a🏹 قوس المعبد"
+      - "EXPERIENCE_BOTTLE:3"
+
+# ─── مناطق الحماية ───────────────────────
+protection:
+  zones:
+    # مثال: منطقة spawn محمية
+    # spawn-area:
+    #   world: world
+    #   x1: -100
+    #   z1: -100
+    #   x2: 100
+    #   z2: 100
+    #   admin-only: true
+
+# ─── مناطق اللور ─────────────────────────
+lore:
+  zones:
+    # مثال:
+    # dragon-mountain:
+    #   world: world
+    #   x: 2500
+    #   z: -1800
+    #   radius: 80
+    #   title: "جبل التنين"
+    #   message: "&7يُقال أن تنيناً عظيماً ناما هنا منذ آلاف السنين...\n&7استعد لما يأتي."
+
+# ─── نقاط الـ Spawn ───────────────────────
+spawns:
+  default:
+    world: world
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    # permission: "" ← فارغ = للجميع
